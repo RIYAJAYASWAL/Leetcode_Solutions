@@ -40,15 +40,15 @@ class DSU{
             size[i]=1;
         }
     }
-    public int find(int n){
-        if(parent[n]==n)return n;
-        return parent[n]=find(parent[n]);
+    public int find(int x){
+        if(parent[x]==x)return x;
+        return parent[x]=find(parent[x]);
     }
     public void merge(int x,int y){
         int rootA=find(x);
         int rootB=find(y);
-        if(rootA==rootB)return;
-        if(size[rootA]<size[rootB]){
+        if(rootA==rootB) return;
+        if(size[rootB]>size[rootA]){
             int temp=rootA;
             rootA=rootB;
             rootB=temp;
