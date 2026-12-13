@@ -5,7 +5,6 @@ class Solution {
         for(int[] r:dp){
             Arrays.fill(r,-1);
         }
-        
         int ans= solve(n,amount,coins,dp);
         return ans==Integer.MAX_VALUE?-1:ans;
     }
