@@ -12,7 +12,8 @@ class Solution {
                 st.push(d*2);
             }else{
                 int a=st.pop();
-                int b=st.peek();
+                int b=st.pop();
+                st.push(b);
                 st.push(a);
                 st.push(a+b);
             }
