@@ -1,29 +1,26 @@
 class Solution {
     public int calPoints(String[] operations) {
-
-        int sum=0;
-        int n=operations.length;
         Stack<Integer> st=new Stack<>();
 
-        for(int i=0;i<n;i++){
-            if(operations[i].equals("C")){
+        for(String c:operations){
+            if(!c.equals("D") && !c.equals("C") && !c.equals("+")){
+                st.push(Integer.parseInt(c));
+            }else if(c.equals("C")){
                 st.pop();
-            }else if(operations[i].equals("D")){
-                st.push(st.peek()*2);
-            }else if(operations[i].equals("+")){
-                int last=st.pop();
-                int secondl=st.peek();
-                st.push(last);
-                st.push(last+secondl);
+            }else if(c.equals("D")){
+                int d=st.peek();
+                st.push(d*2);
             }else{
-                st.push(Integer.parseInt(operations[i]));
+                int a=st.pop();
+                int b=st.peek();
+                st.push(a);
+                st.push(a+b);
             }
         }
-        
+        int sum=0;
         while(!st.isEmpty()){
             sum+=st.pop();
         }
-        
         return sum;
     }
 }
