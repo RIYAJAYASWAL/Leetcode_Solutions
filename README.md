@@ -25,6 +25,7 @@
 | [0164-maximum-gap](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0164-maximum-gap) |
 | [0179-largest-number](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0179-largest-number) |
 | [0198-house-robber](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -275,6 +276,7 @@
 | [0064-minimum-path-sum](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0778-swim-in-rising-water](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0778-swim-in-rising-water) |
 | [0931-minimum-falling-path-sum](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0931-minimum-falling-path-sum) |
@@ -348,6 +350,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0721-accounts-merge) |
@@ -773,6 +776,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
@@ -838,6 +842,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/RIYAJAYASWAL/Leetcode_Solutions/tree/master/0322-coin-change) |
